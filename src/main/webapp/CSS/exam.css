@@ -1,0 +1,183 @@
+@charset "UTF-8";
+
+/* ================= ROOT COLORS ================= */
+:root {
+    --bg: #f1f5f9;
+    --card: #ffffff;
+    --text: #0f172a;
+    --muted: #475569;
+    --accent: gray;
+    --dark: #111827;
+    --button: #000000; /* ✅ Black button color */
+}
+
+/* ================= BODY ================= */
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: var(--bg);
+    margin: 0;
+    color: var(--text);
+}
+
+/* ================= SIDEBAR ================= */
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: var(--dark);
+    padding: 15px;
+    color: white;
+}
+
+.sidebar h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 18px;
+    color: var(--accent);
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li a {
+    display: block;
+    padding: 12px;
+    margin: 6px 0;
+    text-decoration: none;
+    color: white;
+    background: rgba(255,255,255,0.08);
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.sidebar ul li a:hover {
+    background: var(--accent);
+    transform: translateX(5px);
+}
+
+/* ================= MAIN CONTENT ================= */
+.main-content {
+    margin-left: 260px;
+    padding: 25px;
+    width: calc(100% - 260px);
+}
+
+/* ================= TITLES ================= */
+h1, h2 {
+    text-align: center;
+    color: var(--accent);
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+/* ================= FORM / BOX ================= */
+.form-container {
+    width: 850px;
+    margin: 50px auto;
+}
+
+.form-box {
+    background: var(--card);
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* ================= TABLE ================= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background: var(--dark);
+    color: white;
+    padding: 14px;
+    text-align: center;
+    font-size: 14px;
+}
+
+td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 14px;
+    color: var(--text);
+}
+
+tr:hover {
+    background: #e6fffa;
+    transition: 0.3s;
+}
+
+/* ================= BUTTONS ================= */
+button, .action-btn {
+    padding: 8px 14px;
+    background: var(--button); /* ✅ Black button */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+button:hover, .action-btn:hover {
+    background: #333333;
+    transform: scale(1.05);
+}
+
+/* ================= DELETE BUTTON ================= */
+.delete-btn {
+    background-color: #000000;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background-color: #333333;
+}
+
+/* ================= INPUTS ================= */
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 5px rgba(20, 184, 166, 0.4);
+    outline: none;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+    .sidebar {
+        width: 200px;
+    }
+
+    .main-content {
+        margin-left: 200px;
+        width: calc(100% - 200px);
+    }
+
+    .form-container {
+        width: 95%;
+    }
+}

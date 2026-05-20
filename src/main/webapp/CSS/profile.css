@@ -1,0 +1,77 @@
+@charset "UTF-8";
+
+:root {
+	--bg: #f1f5f9;
+	--card: #ffffff;
+	--text: #0f172a;
+	--accent: #14b8a6;
+	--muted: #475569;
+}
+
+/* BODY */
+body {
+	font-family: Arial, sans-serif;
+	background: var(--bg) !important;
+	margin: 0;
+}
+
+/* CONTAINER */
+.container {
+	width: 650px;
+	background: var(--card);
+	margin: 50px auto;
+	padding: 25px;
+	border-radius: 14px;
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* TITLE (FORCE GREEN) */
+h1 {
+	text-align: center;
+	color: var(--accent) !important;
+	margin-bottom: 20px;
+	font-size: 26px;
+}
+
+/* LABELS */
+th {
+	text-align: left;
+	color: var(--muted);
+	font-weight: 600;
+}
+
+/* INPUT */
+input {
+	width: 100%;
+	padding: 10px;
+	border: 1px solid #cbd5e1;
+	border-radius: 8px;
+	transition: 0.3s;
+}
+
+/* INPUT FOCUS */
+input:focus {
+	border-color: var(--accent) !important;
+	box-shadow: 0 0 5px rgba(20, 184, 166, 0.4);
+	outline: none;
+}
+
+/* BUTTON (FORCE GREEN) */
+button {
+	width: 100%;
+	margin-top: 20px;
+	padding: 12px;
+	background: var(--accent) !important;
+	color: white !important;
+	border: none;
+	border-radius: 8px;
+	cursor: pointer;
+	font-weight: 600;
+	transition: 0.3s;
+}
+
+/* BUTTON HOVER */
+button:hover {
+	background: #0d9488 !important;
+	transform: scale(1.03);
+}

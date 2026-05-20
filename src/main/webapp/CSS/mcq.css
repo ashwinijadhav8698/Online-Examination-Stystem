@@ -1,0 +1,101 @@
+@charset "UTF-8";
+
+:root {
+	--bg: #f1f5f9;
+	--card: #ffffff;
+	--text: #0f172a;
+	--accent: #14b8a6; /* GREEN THEME */
+	--danger: #ef4444;
+}
+
+/* BODY */
+body {
+	font-family: Arial, sans-serif;
+	background: var(--bg);
+	margin: 0;
+	padding: 0;
+	color: var(--text);
+}
+
+/* CONTAINER */
+.exam-container {
+	width: 750px;
+	margin: 50px auto;
+}
+
+/* BOX */
+.exam-box {
+	background: var(--card);
+	padding: 30px;
+	border-radius: 14px;
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* HEADER */
+.exam-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 20px;
+}
+
+/* TIMER */
+.timer {
+	background: var(--danger);
+	color: white;
+	padding: 10px 15px;
+	border-radius: 8px;
+	font-weight: bold;
+}
+
+/* QUESTION */
+.question {
+	font-size: 22px;
+	margin-bottom: 25px;
+	color: var(--text);
+	font-weight: 600;
+}
+
+/* OPTIONS */
+.option {
+	display: block;
+	background: #f8fafc;
+	padding: 12px;
+	margin-bottom: 12px;
+	border-radius: 8px;
+	cursor: pointer;
+	border: 1px solid #e2e8f0;
+	transition: 0.3s;
+}
+
+/* OPTION HOVER (GREEN THEME) */
+.option:hover {
+	background: #e6fffa;
+	border-color: var(--accent);
+}
+
+/* BUTTONS */
+.buttons {
+	margin-top: 25px;
+	display: flex;
+	gap: 10px;
+}
+
+/* BUTTON STYLE */
+button {
+	padding: 12px 20px;
+	border: none;
+	background: var(--accent);
+	color: white;
+	border-radius: 8px;
+	cursor: pointer;
+	font-size: 15px;
+	font-weight: 500;
+	transition: 0.3s;
+}
+
+/* BUTTON HOVER */
+button:hover {
+	background: black;
+	transform: scale(1.05);
+}
